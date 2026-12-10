@@ -5,7 +5,7 @@ Tags: recipe, recipe card, recipes, recipe maker, schema
 Requires at least: 6.5
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 4.0.5
+Stable tag: 4.0.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -165,6 +165,9 @@ Each rating stores the rating value, the recipe ID, the date and the visitor's I
 
 
 == Changelog ==
+
+= 4.0.6 =
+* Security: Fixed a cross-site scripting issue in posts with a Recipe Card. Thanks to Wordfence for the report.
 
 = 4.0.5 =
 * Security: Fixed a cross-site scripting issue in the recipe print view. Thanks to Wordfence for the report.

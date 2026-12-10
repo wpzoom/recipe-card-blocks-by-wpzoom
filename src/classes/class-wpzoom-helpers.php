@@ -49,25 +49,48 @@ class WPZOOM_Helpers {
 	/**
 	 * Fix tasty links conflict when convert '<' & '>' to unicode.
 	 *
+	 * This runs after the post was filtered on save, so each decoded tag goes
+	 * through wp_kses_post(), and only in text between tags. Inside a tag, or
+	 * without a partner, "u003c" and "u003e" become entities (4.0.6).
+	 *
 	 * @since 2.7.5
 	 *
 	 * @param string $content The content which should parse.
 	 * @return string
 	 */
 	public static function fix_content_tasty_links_conflict( $content ) {
-		$content = preg_replace_callback(
-			'#(?<!\\\\)(u003c|u003e)#',
-			function( $matches ) {
-				if ( 'u003c' === $matches[1] ) {
-					return '<';
-				} else {
-					return '>';
-				}
-			},
-			$content
-		);
+		if ( ! is_string( $content ) || ( false === strpos( $content, 'u003c' ) && false === strpos( $content, 'u003e' ) ) ) {
+			return $content;
+		}
 
-		return $content;
+		$parts = wp_html_split( $content );
+
+		foreach ( $parts as $i => $part ) {
+			if ( false === strpos( $part, 'u003c' ) && false === strpos( $part, 'u003e' ) ) {
+				continue;
+			}
+
+			// Text between tags: decode whole tags, filtered one by one.
+			if ( '<' !== $part[0] ) {
+				$part = preg_replace_callback(
+					'#(?<!\\\\)u003c((?:(?!u003[ce]).)*?)(?<!\\\\)u003e#s',
+					function( $matches ) {
+						return wp_kses_post( '<' . $matches[1] . '>' );
+					},
+					$part
+				);
+			}
+
+			$parts[ $i ] = preg_replace_callback(
+				'#(?<!\\\\)(u003c|u003e)#',
+				function( $matches ) {
+					return 'u003c' === $matches[1] ? '&lt;' : '&gt;';
+				},
+				$part
+			);
+		}
+
+		return implode( '', $parts );
 	}
 
 	public function render_attributes( $attributes ) {

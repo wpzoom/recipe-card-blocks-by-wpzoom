@@ -865,19 +865,7 @@ class Recipe_Card_Cpt extends Widget_Base {
 	 * @return string
 	 */
 	public function fix_content_tags_conflict( $content ) {
-		$content = preg_replace_callback(
-			'#(?<!\\\\)(u003c|u003e)#',
-			function( $matches ) {
-				if ( 'u003c' === $matches[1] ) {
-					return '<';
-				} else {
-					return '>';
-				}
-			},
-			$content
-		);
-
-		return $content;
+		return \WPZOOM_Helpers::fix_content_tasty_links_conflict( $content );
 	}
 
 }
