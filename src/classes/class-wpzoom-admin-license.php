@@ -70,6 +70,28 @@ if ( ! class_exists( 'WPZoom_Admin_License' ) ) {
             }
         }
 
+		/**
+		 * Labels for the shared WPZOOM AI Connect button, in this plugin's text domain.
+		 *
+		 * @return array
+		 */
+		public static function ai_connect_labels() {
+			return array(
+				'install'           => __( 'Install AI Connect', 'recipe-card-blocks-by-wpzoom' ),
+				'activate'          => __( 'Activate AI Connect', 'recipe-card-blocks-by-wpzoom' ),
+				'open'              => __( 'Connect your AI', 'recipe-card-blocks-by-wpzoom' ),
+				'installing'        => __( 'Installing AI Connect…', 'recipe-card-blocks-by-wpzoom' ),
+				'activating'        => __( 'Activating…', 'recipe-card-blocks-by-wpzoom' ),
+				'done'              => __( 'Done. Opening AI Connect…', 'recipe-card-blocks-by-wpzoom' ),
+				'failed'            => __( 'That did not work:', 'recipe-card-blocks-by-wpzoom' ),
+				'fallback'          => __( 'Install it from WordPress instead', 'recipe-card-blocks-by-wpzoom' ),
+				'error_unsupported' => __( 'WPZOOM AI Connect needs WordPress 6.9 or newer.', 'recipe-card-blocks-by-wpzoom' ),
+				'error_install'     => __( 'You are not allowed to install plugins on this site.', 'recipe-card-blocks-by-wpzoom' ),
+				'error_activate'    => __( 'You are not allowed to activate plugins on this site.', 'recipe-card-blocks-by-wpzoom' ),
+				'error_files'       => __( 'WordPress could not write the plugin files here.', 'recipe-card-blocks-by-wpzoom' ),
+			);
+		}
+
     }
 
     // Instantiate the class.

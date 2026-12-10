@@ -524,3 +524,38 @@ font-size:14px;
     }
 }
 
+
+/* WPZOOM AI Connect card */
+.vcard .vcard-body p.rcb-ai-prompts-title {
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.vcard .vcard-body ul.rcb-ai-prompts {
+    list-style: disc;
+    margin: 0 0 20px 18px;
+    font-size: 12px;
+}
+
+.vcard .vcard-body ul.rcb-ai-prompts li {
+    margin-bottom: 4px;
+}
+
+.vcard .vcard-body a.rcb-btn.is-busy {
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.vcard .vcard-body .wpzoom-aic-status {
+    display: block;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+.vcard .vcard-body .wpzoom-aic-status.is-error {
+    color: #b32d2e;
+}
+
+.vcard .vcard-body p.rcb-ai-learn-more {
+    margin: 16px 0 0;
+}

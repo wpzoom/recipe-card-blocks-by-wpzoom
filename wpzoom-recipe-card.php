@@ -21,6 +21,9 @@
 
 require_once 'src/classes/class-wpzoom-plugin-loader.php';
 
+// One-click install of the free WPZOOM AI Connect plugin (shared by WPZOOM products, declares its class on init).
+require_once __DIR__ . '/src/classes/class-wpzoom-ai-connect-installer.php';
+
 /**
  * Redirect to the WPZOOM Recipe Card Getting Started page on single plugin activation
  *
