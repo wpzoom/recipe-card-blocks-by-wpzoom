@@ -75,7 +75,7 @@ if ( ! class_exists( 'WPZOOM_Print_Template_Manager' ) ) {
 		public static function recipe_card_block( $attributes, $recipe ) {
 			$attributes = self::$helpers->omit( $attributes, array( 'toInsert', 'activeIconSet', 'showModal', 'searchIcon', 'icons' ) );
 			// Import variables into the current symbol table from an array
-			extract( $attributes );
+			extract( $attributes, EXTR_SKIP );
 
 			$class = 'wpzoom-print-recipe-card-block';
 
@@ -141,9 +141,9 @@ if ( ! class_exists( 'WPZOOM_Print_Template_Manager' ) ) {
 					if ( $findpos === false ) {
 						$attachment = sprintf(
 							'<img src="%s" alt="%s" class="%s"/>',
-							$src,
-							$alt,
-							trim( $img_class )
+							esc_url( $src ),
+							esc_attr( $alt ),
+							esc_attr( trim( $img_class ) )
 						);
 					} else {
 						$attachment = wp_get_attachment_image(
@@ -177,9 +177,9 @@ if ( ! class_exists( 'WPZOOM_Print_Template_Manager' ) ) {
 					if ( $findpos === false ) {
 						$attachment = sprintf(
 							'<img src="%s" alt="%s" class="%s"/>',
-							$src,
-							$alt,
-							trim( $img_class )
+							esc_url( $src ),
+							esc_attr( $alt ),
+							esc_attr( trim( $img_class ) )
 						);
 					} else {
 						$attachment = wp_get_attachment_image(
@@ -278,7 +278,7 @@ if ( ! class_exists( 'WPZOOM_Print_Template_Manager' ) ) {
 		public static function ingredients_block( $attributes ) {
 			$attributes = self::$helpers->omit( $attributes, array() );
 			// Import variables into the current symbol table from an array
-			extract( $attributes );
+			extract( $attributes, EXTR_SKIP );
 
 			$class = 'wpzoom-print-ingredients-block';
 
@@ -302,7 +302,7 @@ if ( ! class_exists( 'WPZOOM_Print_Template_Manager' ) ) {
 
 		public static function directions_block( $attributes ) {
 			// Import variables into the current symbol table from an array
-			extract( $attributes );
+			extract( $attributes, EXTR_SKIP );
 
 			$class = 'wpzoom-print-directions-block';
 

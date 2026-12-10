@@ -212,6 +212,10 @@ class WPZOOM_Details_Block {
 		$defaults = self::get_details_default();
 
 		foreach ( $details as $index => $detail ) {
+			if ( ! is_int( $index ) || ! is_array( $detail ) ) {
+				continue;
+			}
+
 			$icon = $label = $value = $unit = '';
 
 			if ( ! empty( $detail['icon'] ) ) {
@@ -259,7 +263,7 @@ class WPZOOM_Details_Block {
 			$output .= sprintf(
 				'<div class="%1$s %1$s-%2$s">%3$s</div>',
 				'detail-item',
-				$index,
+				esc_attr( $index ),
 				$icon . $label . $value . $unit
 			);
 		}

@@ -57,6 +57,36 @@ class WPZOOM_Print {
 		return null;
 	}
 
+	/**
+	 * Drop the attributes that do not match the block's registered schema, the
+	 * check do_blocks() makes before a block renders. parse_blocks() returns
+	 * attributes as stored, so the print view must not trust them as they are.
+	 *
+	 * @since 4.0.5
+	 * @param string $block_name Block name.
+	 * @param array  $attributes Attributes from parse_blocks().
+	 * @return array
+	 */
+	private static function validate_block_attributes( $block_name, $attributes ) {
+		$block_type = WP_Block_Type_Registry::get_instance()->get_registered( $block_name );
+
+		if ( ! $block_type || empty( $block_type->attributes ) ) {
+			return $attributes;
+		}
+
+		foreach ( $attributes as $name => $value ) {
+			if ( ! isset( $block_type->attributes[ $name ] ) ) {
+				continue;
+			}
+
+			if ( is_wp_error( rest_validate_value_from_schema( $value, $block_type->attributes[ $name ], $name ) ) ) {
+				unset( $attributes[ $name ] );
+			}
+		}
+
+		return $attributes;
+	}
+
 	public static function print_page() {
 		preg_match( '/[\/\?]wpzoom_rcb_print[\/=](\d+)([\/\?\&].*)?$/', $_SERVER['REQUEST_URI'], $print_url );
 		$print_atts = array(
@@ -143,7 +173,7 @@ class WPZOOM_Print {
 				$found = self::find_print_block( parse_blocks( $recipe->post_content ), $block_name, (string) $print_atts['block-id'], $recipe->ID );
 				if ( null !== $found ) {
 					$has_WPZOOM_block = true;
-					$attributes       = $found;
+					$attributes       = self::validate_block_attributes( $block_name, $found );
 				}
 			}
 

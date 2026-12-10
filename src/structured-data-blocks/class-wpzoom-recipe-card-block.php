@@ -1946,6 +1946,11 @@ class WPZOOM_Recipe_Card_Block {
 		$output = '';
 
 		foreach ( $details as $index => $detail ) {
+			// Details are a list; any other key or entry is not editor data.
+			if ( ! is_int( $index ) || ! is_array( $detail ) ) {
+				continue;
+			}
+
 			$icon               = $label = $value = $unit = '';
 			$isRestingTimeField = 4 === $index && isset( $detail['isRestingTimeField'] ) ? $detail['isRestingTimeField'] : false;
 
@@ -2052,7 +2057,7 @@ class WPZOOM_Recipe_Card_Block {
 			$output .= sprintf(
 				'<div class="%1$s %1$s-%2$s">%3$s</div>',
 				'detail-item',
-				$index,
+				esc_attr( $index ),
 				$icon . $label . $value . $unit
 			);
 		}
