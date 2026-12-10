@@ -5,7 +5,7 @@ Tags: recipe, recipe card, recipes, recipe maker, schema
 Requires at least: 6.5
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 4.0.6
+Stable tag: 4.0.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -170,7 +170,7 @@ Each rating stores the rating value, the recipe ID, the date and the visitor's I
 
 == Changelog ==
 
-= Unreleased =
+= 4.0.7 =
 * Improved: one-click setup of WPZOOM AI Connect and example prompts on the AI Credits page
 
 = 4.0.6 =

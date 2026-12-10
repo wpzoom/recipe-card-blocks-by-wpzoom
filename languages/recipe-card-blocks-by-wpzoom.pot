@@ -2,21 +2,21 @@
 # This file is distributed under the GPL2+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Recipe Card Blocks 4.0.0\n"
+"Project-Id-Version: Recipe Card Blocks 4.0.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/recipe-card-blocks-by-wpzoom\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-12T16:31:45+00:00\n"
+"POT-Creation-Date: 2026-12-10T18:09:24+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: recipe-card-blocks-by-wpzoom\n"
 
 #. Plugin Name of the plugin
 #: wpzoom-recipe-card.php
-#: elementor/widgets/recipe-card/recipe-card.php:132
+#: elementor/widgets/recipe-card/recipe-card.php:139
 #: elementor/wpzoom-elementor-recipe-card.php:123
 #: src/classes/class-wpzoom-recipe-card-block-gutenberg.php:127
 #: templates/admin/header.php:12
@@ -68,13 +68,13 @@ msgstr ""
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:440
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:568
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:696
-#: elementor/widgets/recipe-card/recipe-card.php:655
-#: elementor/widgets/recipe-card/recipe-card.php:737
-#: elementor/widgets/recipe-card/recipe-card.php:1050
-#: elementor/widgets/recipe-card/recipe-card.php:1125
-#: elementor/widgets/recipe-card/recipe-card.php:1362
-#: elementor/widgets/recipe-card/recipe-card.php:1490
-#: elementor/widgets/recipe-card/recipe-card.php:1618
+#: elementor/widgets/recipe-card/recipe-card.php:662
+#: elementor/widgets/recipe-card/recipe-card.php:744
+#: elementor/widgets/recipe-card/recipe-card.php:1057
+#: elementor/widgets/recipe-card/recipe-card.php:1132
+#: elementor/widgets/recipe-card/recipe-card.php:1369
+#: elementor/widgets/recipe-card/recipe-card.php:1497
+#: elementor/widgets/recipe-card/recipe-card.php:1625
 msgid "Title"
 msgstr ""
 
@@ -91,24 +91,24 @@ msgstr ""
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:650
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:716
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:747
-#: elementor/widgets/recipe-card/recipe-card.php:1147
-#: elementor/widgets/recipe-card/recipe-card.php:1182
-#: elementor/widgets/recipe-card/recipe-card.php:1260
-#: elementor/widgets/recipe-card/recipe-card.php:1306
-#: elementor/widgets/recipe-card/recipe-card.php:1341
-#: elementor/widgets/recipe-card/recipe-card.php:1382
-#: elementor/widgets/recipe-card/recipe-card.php:1413
-#: elementor/widgets/recipe-card/recipe-card.php:1444
-#: elementor/widgets/recipe-card/recipe-card.php:1510
-#: elementor/widgets/recipe-card/recipe-card.php:1541
-#: elementor/widgets/recipe-card/recipe-card.php:1572
-#: elementor/widgets/recipe-card/recipe-card.php:1638
-#: elementor/widgets/recipe-card/recipe-card.php:1669
+#: elementor/widgets/recipe-card/recipe-card.php:1154
+#: elementor/widgets/recipe-card/recipe-card.php:1189
+#: elementor/widgets/recipe-card/recipe-card.php:1267
+#: elementor/widgets/recipe-card/recipe-card.php:1313
+#: elementor/widgets/recipe-card/recipe-card.php:1348
+#: elementor/widgets/recipe-card/recipe-card.php:1389
+#: elementor/widgets/recipe-card/recipe-card.php:1420
+#: elementor/widgets/recipe-card/recipe-card.php:1451
+#: elementor/widgets/recipe-card/recipe-card.php:1517
+#: elementor/widgets/recipe-card/recipe-card.php:1548
+#: elementor/widgets/recipe-card/recipe-card.php:1579
+#: elementor/widgets/recipe-card/recipe-card.php:1645
+#: elementor/widgets/recipe-card/recipe-card.php:1676
 msgid "Color"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:238
-#: elementor/widgets/recipe-card/recipe-card.php:1160
+#: elementor/widgets/recipe-card/recipe-card.php:1167
 #: src/classes/class-wpzoom-settings.php:1087
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/details/block.js:26
@@ -117,52 +117,52 @@ msgid "Details"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:271
-#: elementor/widgets/recipe-card/recipe-card.php:521
-#: elementor/widgets/recipe-card/recipe-card.php:1193
+#: elementor/widgets/recipe-card/recipe-card.php:528
+#: elementor/widgets/recipe-card/recipe-card.php:1200
 msgid "Icon"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:280
-#: elementor/widgets/recipe-card/recipe-card.php:1202
+#: elementor/widgets/recipe-card/recipe-card.php:1209
 msgid "Icon Size"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:292
-#: elementor/widgets/recipe-card/recipe-card.php:1214
+#: elementor/widgets/recipe-card/recipe-card.php:1221
 msgid "Icon Color"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:303
-#: elementor/widgets/recipe-card/recipe-card.php:1225
+#: elementor/widgets/recipe-card/recipe-card.php:1232
 msgid "Bottom Spacing"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:315
-#: elementor/widgets/recipe-card/recipe-card.php:543
-#: elementor/widgets/recipe-card/recipe-card.php:1237
+#: elementor/widgets/recipe-card/recipe-card.php:550
+#: elementor/widgets/recipe-card/recipe-card.php:1244
 msgid "Value"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:349
-#: elementor/widgets/recipe-card/recipe-card.php:1271
+#: elementor/widgets/recipe-card/recipe-card.php:1278
 msgid "Side Spacing"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:361
-#: elementor/widgets/recipe-card/recipe-card.php:552
-#: elementor/widgets/recipe-card/recipe-card.php:1283
+#: elementor/widgets/recipe-card/recipe-card.php:559
+#: elementor/widgets/recipe-card/recipe-card.php:1290
 msgid "Unit"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:397
-#: elementor/widgets/recipe-card/recipe-card.php:1319
+#: elementor/widgets/recipe-card/recipe-card.php:1326
 msgid "Summary"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:432
-#: elementor/widgets/recipe-card/recipe-card.php:647
-#: elementor/widgets/recipe-card/recipe-card.php:657
-#: elementor/widgets/recipe-card/recipe-card.php:1354
+#: elementor/widgets/recipe-card/recipe-card.php:654
+#: elementor/widgets/recipe-card/recipe-card.php:664
+#: elementor/widgets/recipe-card/recipe-card.php:1361
 #: src/classes/class-wpzoom-settings.php:1099
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/ingredients/block.js:63
@@ -172,40 +172,40 @@ msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:471
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:599
-#: elementor/widgets/recipe-card/recipe-card.php:690
-#: elementor/widgets/recipe-card/recipe-card.php:824
-#: elementor/widgets/recipe-card/recipe-card.php:1393
-#: elementor/widgets/recipe-card/recipe-card.php:1521
+#: elementor/widgets/recipe-card/recipe-card.php:697
+#: elementor/widgets/recipe-card/recipe-card.php:831
+#: elementor/widgets/recipe-card/recipe-card.php:1400
+#: elementor/widgets/recipe-card/recipe-card.php:1528
 msgid "Group Title"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:502
-#: elementor/widgets/recipe-card/recipe-card.php:1424
+#: elementor/widgets/recipe-card/recipe-card.php:1431
 msgid "Item"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:533
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:661
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:758
-#: elementor/widgets/recipe-card/recipe-card.php:1455
-#: elementor/widgets/recipe-card/recipe-card.php:1583
-#: elementor/widgets/recipe-card/recipe-card.php:1680
+#: elementor/widgets/recipe-card/recipe-card.php:1462
+#: elementor/widgets/recipe-card/recipe-card.php:1590
+#: elementor/widgets/recipe-card/recipe-card.php:1687
 msgid "Margin"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:545
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:673
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:770
-#: elementor/widgets/recipe-card/recipe-card.php:1467
-#: elementor/widgets/recipe-card/recipe-card.php:1595
-#: elementor/widgets/recipe-card/recipe-card.php:1692
+#: elementor/widgets/recipe-card/recipe-card.php:1474
+#: elementor/widgets/recipe-card/recipe-card.php:1602
+#: elementor/widgets/recipe-card/recipe-card.php:1699
 msgid "Padding"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:560
-#: elementor/widgets/recipe-card/recipe-card.php:729
-#: elementor/widgets/recipe-card/recipe-card.php:739
-#: elementor/widgets/recipe-card/recipe-card.php:1482
+#: elementor/widgets/recipe-card/recipe-card.php:736
+#: elementor/widgets/recipe-card/recipe-card.php:746
+#: elementor/widgets/recipe-card/recipe-card.php:1489
 #: src/classes/class-wpzoom-settings.php:1111
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/directions/block.js:63
@@ -213,27 +213,27 @@ msgid "Directions"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:630
-#: elementor/widgets/recipe-card/recipe-card.php:1552
+#: elementor/widgets/recipe-card/recipe-card.php:1559
 msgid "Step"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:688
-#: elementor/widgets/recipe-card/recipe-card.php:1042
-#: elementor/widgets/recipe-card/recipe-card.php:1610
+#: elementor/widgets/recipe-card/recipe-card.php:1049
+#: elementor/widgets/recipe-card/recipe-card.php:1617
 #: src/classes/class-wpzoom-settings.php:1146
 msgid "Notes"
 msgstr ""
 
 #: elementor/widgets/recipe-card-cpt/recipe-card-cpt.php:727
-#: elementor/widgets/recipe-card/recipe-card.php:1649
+#: elementor/widgets/recipe-card/recipe-card.php:1656
 msgid "Note"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:98
+#: elementor/widgets/recipe-card/recipe-card.php:105
 msgid "Loading gallery media"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:228
+#: elementor/widgets/recipe-card/recipe-card.php:235
 #: src/classes/class-wpzoom-settings.php:1196
 #: src/classes/class-wpzoom-settings.php:1759
 #: dist/blocks.build.js:1
@@ -242,108 +242,108 @@ msgid "Recipe Details"
 msgstr ""
 
 #. translators: 1: opening link tag to the All Recipes page, 2: closing link tag, 3: opening <strong> tag, 4: closing </strong> tag
-#: elementor/widgets/recipe-card/recipe-card.php:253
+#: elementor/widgets/recipe-card/recipe-card.php:260
 #, php-format
 msgid "We recommend creating recipes on the %1$sAll Recipes%2$s page and adding them to Elementor using the %3$sInsert existing Recipe%4$s widget for more flexibility."
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:264
+#: elementor/widgets/recipe-card/recipe-card.php:271
 msgid "NOTE!"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:272
-#: elementor/widgets/recipe-card/recipe-card.php:278
+#: elementor/widgets/recipe-card/recipe-card.php:279
+#: elementor/widgets/recipe-card/recipe-card.php:285
 #: src/classes/class-wpzoom-custom-post.php:190
 #: src/classes/class-wpzoom-settings.php:1515
 msgid "Recipe Title"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:284
+#: elementor/widgets/recipe-card/recipe-card.php:291
 #: src/classes/class-wpzoom-settings.php:1864
 msgid "Recipe Summary"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:289
+#: elementor/widgets/recipe-card/recipe-card.php:296
 msgid "Enter your recipe card summary here"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:296
+#: elementor/widgets/recipe-card/recipe-card.php:303
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:513
 msgid "Recipe Card Image (required)"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:297
+#: elementor/widgets/recipe-card/recipe-card.php:304
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:514
 msgid "Upload image for Recipe Card."
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:319
+#: elementor/widgets/recipe-card/recipe-card.php:326
 msgid "Show Image"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:320
+#: elementor/widgets/recipe-card/recipe-card.php:327
 msgid "Show Recipe Image on Front-End"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:322
-#: elementor/widgets/recipe-card/recipe-card.php:333
-#: elementor/widgets/recipe-card/recipe-card.php:344
-#: elementor/widgets/recipe-card/recipe-card.php:378
-#: elementor/widgets/recipe-card/recipe-card.php:414
-#: elementor/widgets/recipe-card/recipe-card.php:437
-#: elementor/widgets/recipe-card/recipe-card.php:460
-#: elementor/widgets/recipe-card/recipe-card.php:504
-#: elementor/widgets/recipe-card/recipe-card.php:1004
+#: elementor/widgets/recipe-card/recipe-card.php:329
+#: elementor/widgets/recipe-card/recipe-card.php:340
+#: elementor/widgets/recipe-card/recipe-card.php:351
+#: elementor/widgets/recipe-card/recipe-card.php:385
+#: elementor/widgets/recipe-card/recipe-card.php:421
+#: elementor/widgets/recipe-card/recipe-card.php:444
+#: elementor/widgets/recipe-card/recipe-card.php:467
+#: elementor/widgets/recipe-card/recipe-card.php:511
+#: elementor/widgets/recipe-card/recipe-card.php:1011
 msgid "Show"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:323
-#: elementor/widgets/recipe-card/recipe-card.php:334
-#: elementor/widgets/recipe-card/recipe-card.php:345
-#: elementor/widgets/recipe-card/recipe-card.php:379
-#: elementor/widgets/recipe-card/recipe-card.php:415
-#: elementor/widgets/recipe-card/recipe-card.php:438
-#: elementor/widgets/recipe-card/recipe-card.php:461
-#: elementor/widgets/recipe-card/recipe-card.php:505
-#: elementor/widgets/recipe-card/recipe-card.php:1003
+#: elementor/widgets/recipe-card/recipe-card.php:330
+#: elementor/widgets/recipe-card/recipe-card.php:341
+#: elementor/widgets/recipe-card/recipe-card.php:352
+#: elementor/widgets/recipe-card/recipe-card.php:386
+#: elementor/widgets/recipe-card/recipe-card.php:422
+#: elementor/widgets/recipe-card/recipe-card.php:445
+#: elementor/widgets/recipe-card/recipe-card.php:468
+#: elementor/widgets/recipe-card/recipe-card.php:512
+#: elementor/widgets/recipe-card/recipe-card.php:1010
 msgid "Hide"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:330
+#: elementor/widgets/recipe-card/recipe-card.php:337
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:592
 msgid "Print Button"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:331
+#: elementor/widgets/recipe-card/recipe-card.php:338
 #: src/classes/class-wpzoom-settings.php:1724
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:595
 msgid "Display Print Button"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:341
+#: elementor/widgets/recipe-card/recipe-card.php:348
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:605
 msgid "Pinterest Button"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:342
+#: elementor/widgets/recipe-card/recipe-card.php:349
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:608
 msgid "Display Pinterest Button"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:353
+#: elementor/widgets/recipe-card/recipe-card.php:360
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:619
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:643
 msgid "Header Content Align"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:357
+#: elementor/widgets/recipe-card/recipe-card.php:364
 #: src/classes/class-wpzoom-settings.php:1159
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:626
@@ -351,14 +351,14 @@ msgstr ""
 msgid "Left"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:361
+#: elementor/widgets/recipe-card/recipe-card.php:368
 #: src/classes/class-wpzoom-settings.php:1160
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:657
 msgid "Center"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:365
+#: elementor/widgets/recipe-card/recipe-card.php:372
 #: src/classes/class-wpzoom-settings.php:1161
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:633
@@ -366,42 +366,43 @@ msgstr ""
 msgid "Right"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:375
+#: elementor/widgets/recipe-card/recipe-card.php:382
+#: src/classes/class-wpzoom-manage-ratings.php:1158
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:672
 msgid "Author"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:376
+#: elementor/widgets/recipe-card/recipe-card.php:383
 #: src/classes/class-wpzoom-settings.php:1056
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:675
 msgid "Display Author"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:386
-#: elementor/widgets/recipe-card/recipe-card.php:392
+#: elementor/widgets/recipe-card/recipe-card.php:393
+#: elementor/widgets/recipe-card/recipe-card.php:399
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:685
 msgid "Custom author name"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:387
+#: elementor/widgets/recipe-card/recipe-card.php:394
 msgid "Default: Post author name"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:404
+#: elementor/widgets/recipe-card/recipe-card.php:411
 msgid "Recipe Schema Markup"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:412
+#: elementor/widgets/recipe-card/recipe-card.php:419
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:717
 msgid "Course (required)"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:421
-#: elementor/widgets/recipe-card/recipe-card.php:425
+#: elementor/widgets/recipe-card/recipe-card.php:428
+#: elementor/widgets/recipe-card/recipe-card.php:432
 #: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:1360
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/details/components/Inspector.js:115
@@ -410,21 +411,21 @@ msgstr ""
 msgid "Course"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:422
-#: elementor/widgets/recipe-card/recipe-card.php:445
-#: elementor/widgets/recipe-card/recipe-card.php:468
-#: elementor/widgets/recipe-card/recipe-card.php:481
+#: elementor/widgets/recipe-card/recipe-card.php:429
+#: elementor/widgets/recipe-card/recipe-card.php:452
+#: elementor/widgets/recipe-card/recipe-card.php:475
+#: elementor/widgets/recipe-card/recipe-card.php:488
 msgid "Separate with commas or the Enter key."
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:435
+#: elementor/widgets/recipe-card/recipe-card.php:442
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:738
 msgid "Cuisine (required)"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:444
-#: elementor/widgets/recipe-card/recipe-card.php:448
+#: elementor/widgets/recipe-card/recipe-card.php:451
+#: elementor/widgets/recipe-card/recipe-card.php:455
 #: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:1361
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/details/components/Inspector.js:128
@@ -433,39 +434,39 @@ msgstr ""
 msgid "Cuisine"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:458
+#: elementor/widgets/recipe-card/recipe-card.php:465
 #: src/classes/class-wpzoom-settings.php:1043
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:761
 msgid "Display Difficulty"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:467
+#: elementor/widgets/recipe-card/recipe-card.php:474
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:768
 msgid "Add difficulty level"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:480
+#: elementor/widgets/recipe-card/recipe-card.php:487
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:778
 msgid "Keywords (recommended)"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:492
+#: elementor/widgets/recipe-card/recipe-card.php:499
 msgid "Additional Details"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:502
+#: elementor/widgets/recipe-card/recipe-card.php:509
 msgid "Display Detail Item"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:512
+#: elementor/widgets/recipe-card/recipe-card.php:519
 msgid "Label"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:566
-#: src/classes/import/class-wpzoom-import-wprm.php:376
+#: elementor/widgets/recipe-card/recipe-card.php:573
+#: src/classes/import/class-wpzoom-import-wprm.php:485
 #: src/structured-data-blocks/class-wpzoom-details.php:174
 #: src/structured-data-blocks/class-wpzoom-nutrition.php:454
 #: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:1818
@@ -480,8 +481,8 @@ msgstr ""
 msgid "Servings"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:576
-#: src/classes/import/class-wpzoom-import-wprm.php:384
+#: elementor/widgets/recipe-card/recipe-card.php:583
+#: src/classes/import/class-wpzoom-import-wprm.php:493
 #: src/structured-data-blocks/class-wpzoom-details.php:181
 #: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:1826
 #: dist/blocks.build.js:1
@@ -493,8 +494,8 @@ msgstr ""
 msgid "Prep time"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:586
-#: src/classes/import/class-wpzoom-import-wprm.php:392
+#: elementor/widgets/recipe-card/recipe-card.php:593
+#: src/classes/import/class-wpzoom-import-wprm.php:501
 #: src/structured-data-blocks/class-wpzoom-details.php:188
 #: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:1834
 #: dist/blocks.build.js:1
@@ -507,8 +508,8 @@ msgstr ""
 msgid "Cooking time"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:597
-#: src/classes/import/class-wpzoom-import-wprm.php:400
+#: elementor/widgets/recipe-card/recipe-card.php:604
+#: src/classes/import/class-wpzoom-import-wprm.php:509
 #: src/structured-data-blocks/class-wpzoom-details.php:195
 #: src/structured-data-blocks/class-wpzoom-nutrition.php:458
 #: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:1842
@@ -523,236 +524,236 @@ msgstr ""
 msgid "Calories"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:607
+#: elementor/widgets/recipe-card/recipe-card.php:614
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:982
 msgid "Resting Time"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:615
+#: elementor/widgets/recipe-card/recipe-card.php:622
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:1015
 msgid "Baking Time"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:623
+#: elementor/widgets/recipe-card/recipe-card.php:630
 #: src/structured-data-blocks/class-wpzoom-nutrition.php:450
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:1042
 msgid "Serving Size"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:631
+#: elementor/widgets/recipe-card/recipe-card.php:638
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/Inspector.js:1069
 msgid "Net Carbs"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:667
+#: elementor/widgets/recipe-card/recipe-card.php:674
 msgid "Ingredient Name"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:679
+#: elementor/widgets/recipe-card/recipe-card.php:686
 msgid "Ingredient Group?"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:681
-#: elementor/widgets/recipe-card/recipe-card.php:815
+#: elementor/widgets/recipe-card/recipe-card.php:688
+#: elementor/widgets/recipe-card/recipe-card.php:822
 msgid "Yes"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:682
-#: elementor/widgets/recipe-card/recipe-card.php:816
+#: elementor/widgets/recipe-card/recipe-card.php:689
+#: elementor/widgets/recipe-card/recipe-card.php:823
 msgid "No"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:693
+#: elementor/widgets/recipe-card/recipe-card.php:700
 msgid "Ingredients Group"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:694
+#: elementor/widgets/recipe-card/recipe-card.php:701
 msgid "Enter Ingredients Group Title"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:708
+#: elementor/widgets/recipe-card/recipe-card.php:715
 msgid "1 Ingredient"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:711
+#: elementor/widgets/recipe-card/recipe-card.php:718
 msgid "2 Ingredient"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:714
+#: elementor/widgets/recipe-card/recipe-card.php:721
 msgid "3 Ingredient"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:717
+#: elementor/widgets/recipe-card/recipe-card.php:724
 msgid "4 Ingredient"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:749
+#: elementor/widgets/recipe-card/recipe-card.php:756
 msgid "Step description"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:769
+#: elementor/widgets/recipe-card/recipe-card.php:776
 msgid "Image"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:776
+#: elementor/widgets/recipe-card/recipe-card.php:783
 msgid "Photo"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:791
+#: elementor/widgets/recipe-card/recipe-card.php:798
 msgid "Gallery"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:798
+#: elementor/widgets/recipe-card/recipe-card.php:805
 msgid "Add Images"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:813
+#: elementor/widgets/recipe-card/recipe-card.php:820
 msgid "Directions Group?"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:827
+#: elementor/widgets/recipe-card/recipe-card.php:834
 msgid "Direction Group Title"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:828
+#: elementor/widgets/recipe-card/recipe-card.php:835
 msgid "Enter Directions Group Title"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:842
-#: elementor/widgets/recipe-card/recipe-card.php:845
-#: elementor/widgets/recipe-card/recipe-card.php:848
-#: elementor/widgets/recipe-card/recipe-card.php:851
+#: elementor/widgets/recipe-card/recipe-card.php:849
+#: elementor/widgets/recipe-card/recipe-card.php:852
+#: elementor/widgets/recipe-card/recipe-card.php:855
+#: elementor/widgets/recipe-card/recipe-card.php:858
 msgid "Directions Step"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:864
+#: elementor/widgets/recipe-card/recipe-card.php:871
 msgid "Video"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:872
+#: elementor/widgets/recipe-card/recipe-card.php:879
 msgid "Source"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:876
+#: elementor/widgets/recipe-card/recipe-card.php:883
 msgid "Embed"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:877
+#: elementor/widgets/recipe-card/recipe-card.php:884
 msgid "Self Hosted"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:886
+#: elementor/widgets/recipe-card/recipe-card.php:893
 msgid "Link"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:895
+#: elementor/widgets/recipe-card/recipe-card.php:902
 msgid "Enter your URL"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:908
+#: elementor/widgets/recipe-card/recipe-card.php:915
 #: templates/admin/import/import-panel.php:119
 #: templates/admin/import/import-panel.php:129
 msgid "Choose File"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:926
+#: elementor/widgets/recipe-card/recipe-card.php:933
 msgid "Video Title"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:940
+#: elementor/widgets/recipe-card/recipe-card.php:947
 msgid "Video Description"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:953
+#: elementor/widgets/recipe-card/recipe-card.php:960
 msgid "Video Options"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:965
+#: elementor/widgets/recipe-card/recipe-card.php:972
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/VideoUpload.js:346
 msgid "Autoplay"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:977
+#: elementor/widgets/recipe-card/recipe-card.php:984
 msgid "Mute"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:989
+#: elementor/widgets/recipe-card/recipe-card.php:996
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/VideoUpload.js:352
 msgid "Loop"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1001
+#: elementor/widgets/recipe-card/recipe-card.php:1008
 msgid "Player Controls"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1016
+#: elementor/widgets/recipe-card/recipe-card.php:1023
 msgid "Poster"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1030
+#: elementor/widgets/recipe-card/recipe-card.php:1037
 msgid "View"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1061
+#: elementor/widgets/recipe-card/recipe-card.php:1068
 msgid "Note text"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1090
+#: elementor/widgets/recipe-card/recipe-card.php:1097
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/style-picker.js:100
 msgid "Styles"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1098
+#: elementor/widgets/recipe-card/recipe-card.php:1105
 msgid "Recipe Card Style"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1104
-#: src/classes/class-wpzoom-helpers.php:121
+#: elementor/widgets/recipe-card/recipe-card.php:1111
+#: src/classes/class-wpzoom-helpers.php:144
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/style-picker.js:46
 msgid "Modern"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1108
-#: src/classes/class-wpzoom-helpers.php:120
+#: elementor/widgets/recipe-card/recipe-card.php:1115
+#: src/classes/class-wpzoom-helpers.php:143
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/style-picker.js:41
 msgid "Clean"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1112
-#: src/classes/class-wpzoom-helpers.php:122
+#: elementor/widgets/recipe-card/recipe-card.php:1119
+#: src/classes/class-wpzoom-helpers.php:145
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/style-picker.js:51
 msgid "Amber"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1763
-#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2225
+#: elementor/widgets/recipe-card/recipe-card.php:1770
+#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2230
 msgid "Course:"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1766
-#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2232
+#: elementor/widgets/recipe-card/recipe-card.php:1773
+#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2237
 msgid "Cuisine:"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:1769
-#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2239
+#: elementor/widgets/recipe-card/recipe-card.php:1776
+#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2244
 msgid "Difficulty:"
 msgstr ""
 
-#: elementor/widgets/recipe-card/recipe-card.php:2310
+#: elementor/widgets/recipe-card/recipe-card.php:2317
 #: src/classes/class-wpzoom-settings.php:1718
 #: src/structured-data-blocks/class-wpzoom-ingredients.php:135
-#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2664
+#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2669
 #: src/structured-data-blocks/class-wpzoom-steps.php:135
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/directions/components/Direction.js:412
@@ -770,6 +771,69 @@ msgstr ""
 #: src/wpzoom-blocks/recipe-card/components/RecipeCard.js:496
 #: src/wpzoom-blocks/recipe-card/components/RecipeCard.js:671
 msgid "Recipe by"
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:80
+msgid "Install AI Connect"
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:81
+msgid "Activate AI Connect"
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:82
+msgid "Connect your AI"
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:83
+msgid "Installing AI Connect…"
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:84
+#: src/classes/class-wpzoom-settings.php:650
+msgid "Activating…"
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:85
+msgid "Done. Opening AI Connect…"
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:86
+msgid "That did not work:"
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:87
+msgid "Install it from WordPress instead"
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:88
+msgid "WPZOOM AI Connect needs WordPress 6.9 or newer."
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:89
+#: src/classes/class-wpzoom-settings.php:689
+msgid "You are not allowed to install plugins on this site."
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:90
+#: src/classes/class-wpzoom-settings.php:720
+msgid "You are not allowed to activate plugins on this site."
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:91
+msgid "WordPress could not write the plugin files here."
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:92
+msgid "Works with"
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:93
+msgid "Learn more about AI Connect"
+msgstr ""
+
+#: src/classes/class-wpzoom-admin-license.php:94
+msgid "AI features need WordPress 6.9 or newer."
 msgstr ""
 
 #: src/classes/class-wpzoom-admin-menu.php:33
@@ -791,12 +855,12 @@ msgid "Settings"
 msgstr ""
 
 #: src/classes/class-wpzoom-admin-menu.php:55
-#: src/classes/class-wpzoom-manage-ratings.php:2163
+#: src/classes/class-wpzoom-manage-ratings.php:2165
 msgid "Ratings & Analytics"
 msgstr ""
 
 #: src/classes/class-wpzoom-admin-menu.php:56
-#: src/classes/class-wpzoom-manage-ratings.php:2152
+#: src/classes/class-wpzoom-manage-ratings.php:2154
 #: src/classes/class-wpzoom-settings.php:1987
 msgid "Ratings"
 msgstr ""
@@ -1064,24 +1128,24 @@ msgstr ""
 msgid "Shortcode:"
 msgstr ""
 
-#: src/classes/class-wpzoom-helpers.php:118
+#: src/classes/class-wpzoom-helpers.php:141
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/style-picker.js:31
 msgid "Base"
 msgstr ""
 
-#: src/classes/class-wpzoom-helpers.php:119
+#: src/classes/class-wpzoom-helpers.php:142
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/style-picker.js:36
 msgid "Onyx"
 msgstr ""
 
-#: src/classes/class-wpzoom-helpers.php:169
+#: src/classes/class-wpzoom-helpers.php:192
 msgid "What is Cook Mode?"
 msgstr ""
 
-#: src/classes/class-wpzoom-helpers.php:406
-#: src/classes/class-wpzoom-helpers.php:417
+#: src/classes/class-wpzoom-helpers.php:429
+#: src/classes/class-wpzoom-helpers.php:440
 #: dist/blocks.build.js:1
 #: src/helpers/convertMinutesToHours.js:38
 #: src/helpers/convertMinutesToHours.js:50
@@ -1090,8 +1154,8 @@ msgid_plural "hours"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/classes/class-wpzoom-helpers.php:410
-#: src/classes/class-wpzoom-helpers.php:421
+#: src/classes/class-wpzoom-helpers.php:433
+#: src/classes/class-wpzoom-helpers.php:444
 #: dist/blocks.build.js:1
 #: src/helpers/convertMinutesToHours.js:43
 #: src/helpers/convertMinutesToHours.js:55
@@ -1402,7 +1466,7 @@ msgstr ""
 
 #: src/classes/class-wpzoom-lite-vs-pro.php:400
 #: src/classes/class-wpzoom-lite-vs-pro.php:552
-#: src/classes/class-wpzoom-manage-ratings.php:1679
+#: src/classes/class-wpzoom-manage-ratings.php:1681
 #: src/classes/class-wpzoom-settings.php:2759
 msgid "Ratings Analytics"
 msgstr ""
@@ -1488,7 +1552,7 @@ msgid "Premium Support"
 msgstr ""
 
 #: src/classes/class-wpzoom-lite-vs-pro.php:510
-#: src/classes/class-wpzoom-lite-vs-pro.php:670
+#: src/classes/class-wpzoom-lite-vs-pro.php:657
 #: src/classes/class-wpzoom-manage-ratings.php:287
 #: templates/admin/footer.php:15
 msgid "Support"
@@ -1503,7 +1567,7 @@ msgid "Email Support"
 msgstr ""
 
 #: src/classes/class-wpzoom-lite-vs-pro.php:519
-#: src/classes/class-wpzoom-manage-ratings.php:1698
+#: src/classes/class-wpzoom-manage-ratings.php:1700
 #: src/classes/class-wpzoom-recipes-page-notice.php:95
 #: templates/admin/import/import-panel.php:106
 #: templates/admin/import/import-panel.php:153
@@ -1548,102 +1612,92 @@ msgstr ""
 msgid "Subscribe"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:599
-#: src/classes/class-wpzoom-settings.php:2811
-msgid "Thank you!"
-msgstr ""
-
-#: src/classes/class-wpzoom-lite-vs-pro.php:600
-#: src/classes/class-wpzoom-settings.php:2812
-msgid "You have successfully joined our subscriber list."
-msgstr ""
-
-#: src/classes/class-wpzoom-lite-vs-pro.php:616
+#: src/classes/class-wpzoom-lite-vs-pro.php:603
 msgid "Need help?"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:617
+#: src/classes/class-wpzoom-lite-vs-pro.php:604
 msgid "Documentation is the place where you’ll find the information needed to setup the plugin quickly, and other details about plugin-specific features. You can also get in touch with our team by contacting us through our website."
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:619
+#: src/classes/class-wpzoom-lite-vs-pro.php:606
 #: src/classes/class-wpzoom-settings.php:978
 msgid "Documentation"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:619
+#: src/classes/class-wpzoom-lite-vs-pro.php:606
 msgid "Support Desk"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:629
+#: src/classes/class-wpzoom-lite-vs-pro.php:616
 msgid "Video Tutorials"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:630
+#: src/classes/class-wpzoom-lite-vs-pro.php:617
 msgid "Below you can find a video tutorials that will guide you through configuring basic things in the plugin after installing it."
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:646
+#: src/classes/class-wpzoom-lite-vs-pro.php:633
 msgid "Follow Us"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:648
+#: src/classes/class-wpzoom-lite-vs-pro.php:635
 msgid "Follow us on social media for plugin updates and SEO tips!"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:650
+#: src/classes/class-wpzoom-lite-vs-pro.php:637
 msgid "Twitter"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:650
-#: src/classes/class-wpzoom-settings.php:2842
+#: src/classes/class-wpzoom-lite-vs-pro.php:637
+#: src/classes/class-wpzoom-settings.php:2829
 msgid "X (Twitter)"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:651
+#: src/classes/class-wpzoom-lite-vs-pro.php:638
 msgid "Facebook Page"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:651
-#: src/classes/class-wpzoom-settings.php:2830
+#: src/classes/class-wpzoom-lite-vs-pro.php:638
+#: src/classes/class-wpzoom-settings.php:2817
 msgid "Facebook"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:652
-#: src/classes/class-wpzoom-settings.php:2836
+#: src/classes/class-wpzoom-lite-vs-pro.php:639
+#: src/classes/class-wpzoom-settings.php:2823
 msgid "Facebook Group for Food Bloggers"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:653
-#: src/classes/class-wpzoom-settings.php:2848
+#: src/classes/class-wpzoom-lite-vs-pro.php:640
+#: src/classes/class-wpzoom-settings.php:2835
 msgid "Instagram"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:667
+#: src/classes/class-wpzoom-lite-vs-pro.php:654
 msgid "Check out our WordPress themes"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:667
+#: src/classes/class-wpzoom-lite-vs-pro.php:654
 msgid "Our Themes"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:668
+#: src/classes/class-wpzoom-lite-vs-pro.php:655
 msgid "Check out our other WordPress plugins"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:668
+#: src/classes/class-wpzoom-lite-vs-pro.php:655
 msgid "Our Plugins"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:669
+#: src/classes/class-wpzoom-lite-vs-pro.php:656
 msgid "See the latest updates on our blog"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:669
+#: src/classes/class-wpzoom-lite-vs-pro.php:656
 msgid "Blog"
 msgstr ""
 
-#: src/classes/class-wpzoom-lite-vs-pro.php:670
+#: src/classes/class-wpzoom-lite-vs-pro.php:657
 msgid "Get support"
 msgstr ""
 
@@ -1672,92 +1726,323 @@ msgstr ""
 msgid "Ratings per page"
 msgstr ""
 
+#: src/classes/class-wpzoom-manage-ratings.php:265
+msgid "Overview"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:267
+msgid "You can manage ratings made on your site similar to the way you manage posts and other content. This screen is customizable in the same ways as other management screens, and you can act on ratings using the on-hover action links."
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:273
+msgid "Moderating Ratings"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:275
+msgid "A red bar on the left means the rating is waiting for you to moderate it."
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:276
+msgid "In the <strong>Author</strong> column, the author&#8217;s name, email address, and blog URL is shown."
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:277
+msgid "In the <strong>Type</strong> column, are displayed the type of rating. There are two types of ratings available: User Rating and Comment Rating. Near the Type column, the <strong>IP</strong> address is shown in and by clicking on this link will show you all the ratings or comments made from this IP address."
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:278
+msgid "In the <strong>Rating or Comment</strong> column, hovering over any row item gives you options to approve, edit, spam mark, or trash that record from Database."
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:279
+msgid "In the <strong>Post</strong> column, there are two elements. The text is the name of the post that inspired the comment, and links to the post editor for that entry. The View Post link leads to that post on your live site."
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:280
+msgid "In the <strong>Submitted on</strong> column, the date and time the rating or comment was left on your site appears. Clicking on the date/time link will take you to that comment on your live site."
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:285
+msgid "For more information:"
+msgstr ""
+
 #: src/classes/class-wpzoom-manage-ratings.php:286
 msgid "Documentation on Ratings"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:438
+#: src/classes/class-wpzoom-manage-ratings.php:440
 msgid "Permission denied."
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:445
+#: src/classes/class-wpzoom-manage-ratings.php:447
 msgid "Invalid request."
 msgstr ""
 
 #. translators: %d: Number of ratings processed
-#: src/classes/class-wpzoom-manage-ratings.php:497
+#: src/classes/class-wpzoom-manage-ratings.php:499
 #, php-format
 msgid "%d rating updated."
 msgid_plural "%d ratings updated."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:965
+#: src/classes/class-wpzoom-manage-ratings.php:629
+msgid "Search results for"
+msgstr ""
+
+#. translators: %s: Number of ratings.
+#: src/classes/class-wpzoom-manage-ratings.php:651
+#, php-format
+msgid "%s Rating in moderation"
+msgid_plural "%s Ratings in moderation"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:763
+#: src/classes/class-wpzoom-manage-ratings.php:788
+msgid "Unapprove this comment"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:764
+#: src/classes/class-wpzoom-manage-ratings.php:789
+#: src/classes/class-wpzoom-manage-ratings.php:975
+#: src/classes/class-wpzoom-manage-ratings.php:2127
+msgid "Unapprove"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:771
+#: src/classes/class-wpzoom-manage-ratings.php:780
+msgid "Approve this comment"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:772
+#: src/classes/class-wpzoom-manage-ratings.php:781
+#: src/classes/class-wpzoom-manage-ratings.php:968
+#: src/classes/class-wpzoom-manage-ratings.php:2126
+msgid "Approve"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:803
+msgid "Mark this comment as spam"
+msgstr ""
+
+#. translators: "Mark as spam" link.
+#: src/classes/class-wpzoom-manage-ratings.php:805
+msgctxt "verb"
+msgid "Spam"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:812
+msgid "Restore this comment from the spam"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:813
+msgctxt "comment"
+msgid "Not Spam"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:822
+msgid "Restore this comment from the Trash"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:823
+msgid "Restore"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:832
+msgid "Delete this comment permanently"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:833
+#: src/classes/class-wpzoom-manage-ratings.php:982
+#: src/classes/class-wpzoom-manage-ratings.php:2128
+msgid "Delete Permanently"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:840
+msgid "Move this comment to the Trash"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:841
+msgctxt "verb"
+msgid "Trash"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:849
+msgid "Edit this comment"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:850
+#: dist/blocks.build.js:1
+#: src/wpzoom-blocks/recipe-card/components/term-editor.js:102
+msgid "Edit"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:894
+#: src/classes/class-wpzoom-manage-ratings.php:1016
+msgid "Show more details"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:967
 msgid "Approve this rating"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:972
+#: src/classes/class-wpzoom-manage-ratings.php:974
 msgid "Unapprove this rating"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:979
+#: src/classes/class-wpzoom-manage-ratings.php:981
 msgid "Delete this rating permanently"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1379
-#: src/classes/class-wpzoom-manage-ratings.php:1402
+#. translators: %s: Number of items.
+#: src/classes/class-wpzoom-manage-ratings.php:1038
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1080
+msgid "First page"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1091
+msgid "Previous page"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1098
+#: src/classes/class-wpzoom-manage-ratings.php:1102
+msgid "Current Page"
+msgstr ""
+
+#. translators: 1: Current page, 2: Total pages.
+#: src/classes/class-wpzoom-manage-ratings.php:1110
+#, php-format
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1121
+msgid "Next page"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1132
+msgid "Last page"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1159
+msgctxt "column name"
+msgid "Type"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1160
+msgctxt "column name"
+msgid "Visibility"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1161
+msgctxt "column name"
+msgid "IP"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1162
+msgctxt "column name"
+msgid "Rating"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1163
+#: src/classes/class-wpzoom-privacy-policy.php:142
+msgid "Recipe"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1164
+msgctxt "column name"
+msgid "Submitted on"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1262
+#: src/classes/class-wpzoom-manage-ratings.php:2196
+#: src/classes/class-wpzoom-manage-ratings.php:2292
+msgid "Select All"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1381
+#: src/classes/class-wpzoom-manage-ratings.php:1404
 #: src/classes/class-wpzoom-rating-stars.php:574
 msgid "Guest"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1443
+#: src/classes/class-wpzoom-manage-ratings.php:1445
 msgid "n/a"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1454
+#: src/classes/class-wpzoom-manage-ratings.php:1456
 msgid "Comment Rating"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1456
+#: src/classes/class-wpzoom-manage-ratings.php:1458
 #: src/classes/class-wpzoom-settings.php:1999
 msgid "User Rating"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1468
+#: src/classes/class-wpzoom-manage-ratings.php:1470
 msgid "Public"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1473
+#: src/classes/class-wpzoom-manage-ratings.php:1475
 msgid "Private"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1477
+#: src/classes/class-wpzoom-manage-ratings.php:1479
 msgid "Rating only"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1514
+#: src/classes/class-wpzoom-manage-ratings.php:1516
 msgid "Private review:"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1594
+#. translators: 1: Comment date, 2: Comment time.
+#. translators: 1: Rating date, 2: Rating time.
+#: src/classes/class-wpzoom-manage-ratings.php:1535
+#: src/classes/class-wpzoom-manage-ratings.php:1555
+#, php-format
+msgid "%1$s at %2$s"
+msgstr ""
+
+#. translators: Comment date format. See https://www.php.net/manual/datetime.format.php
+#. translators: Rating date format. See https://www.php.net/manual/datetime.format.php
+#: src/classes/class-wpzoom-manage-ratings.php:1537
+#: src/classes/class-wpzoom-manage-ratings.php:1557
+msgid "Y/m/d"
+msgstr ""
+
+#. translators: Comment time format. See https://www.php.net/manual/datetime.format.php
+#. translators: Rating time format. See https://www.php.net/manual/datetime.format.php
+#: src/classes/class-wpzoom-manage-ratings.php:1539
+#: src/classes/class-wpzoom-manage-ratings.php:1559
+msgid "g:i a"
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:1596
 msgid "View Post"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1620
+#: src/classes/class-wpzoom-manage-ratings.php:1622
 msgid "All"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1624
-#: src/classes/class-wpzoom-manage-ratings.php:1766
+#: src/classes/class-wpzoom-manage-ratings.php:1626
+#: src/classes/class-wpzoom-manage-ratings.php:1768
 msgid "Pending"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1628
-#: src/classes/class-wpzoom-manage-ratings.php:1761
+#: src/classes/class-wpzoom-manage-ratings.php:1630
+#: src/classes/class-wpzoom-manage-ratings.php:1763
 msgid "Approved"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1680
+#: src/classes/class-wpzoom-manage-ratings.php:1682
 #: src/classes/class-wpzoom-settings.php:999
 #: templates/admin/import/import-panel.php:101
 #: templates/admin/import/import-panel.php:148
@@ -1765,180 +2050,171 @@ msgid "PRO Feature"
 msgstr ""
 
 #. translators: %s: number of ratings collected so far
-#: src/classes/class-wpzoom-manage-ratings.php:1686
+#: src/classes/class-wpzoom-manage-ratings.php:1688
 #, php-format
 msgid "You have collected %s rating so far. Upgrade to see how your recipes are performing:"
 msgid_plural "You have collected %s ratings so far. Upgrade to see how your recipes are performing:"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1692
+#: src/classes/class-wpzoom-manage-ratings.php:1694
 msgid "Total, approved, pending and average rating at a glance"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1693
+#: src/classes/class-wpzoom-manage-ratings.php:1695
 msgid "7-day activity chart with period-on-period change"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1694
+#: src/classes/class-wpzoom-manage-ratings.php:1696
 msgid "Rating distribution across 1 to 5 stars"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1695
+#: src/classes/class-wpzoom-manage-ratings.php:1697
 msgid "Top rated recipes and most voted recipes, by date range"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1756
+#: src/classes/class-wpzoom-manage-ratings.php:1758
 msgid "Total"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1772
+#: src/classes/class-wpzoom-manage-ratings.php:1774
 #: templates/public/comment-rating-form.php:26
 #: templates/public/rating-modal.php:71
 msgid "Average"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1779
-#: src/classes/class-wpzoom-manage-ratings.php:1977
+#: src/classes/class-wpzoom-manage-ratings.php:1781
+#: src/classes/class-wpzoom-manage-ratings.php:1979
 msgid "Last 7 Days"
 msgstr ""
 
 #. translators: %s: number of ratings
-#: src/classes/class-wpzoom-manage-ratings.php:1784
+#: src/classes/class-wpzoom-manage-ratings.php:1786
 #, php-format
 msgid "Past 30 days: %s"
 msgstr ""
 
 #. translators: 1: day name, 2: number of ratings
-#: src/classes/class-wpzoom-manage-ratings.php:1800
+#: src/classes/class-wpzoom-manage-ratings.php:1802
 #, php-format
 msgid "%1$s: %2$d rating"
 msgid_plural "%1$s: %2$d ratings"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1814
+#: src/classes/class-wpzoom-manage-ratings.php:1816
 msgid "Rating Distribution"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1820
+#: src/classes/class-wpzoom-manage-ratings.php:1822
 #, php-format
 msgid "%d ratings"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1976
+#: src/classes/class-wpzoom-manage-ratings.php:1978
 msgid "All Time"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1978
+#: src/classes/class-wpzoom-manage-ratings.php:1980
 msgid "Last 30 Days"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1979
+#: src/classes/class-wpzoom-manage-ratings.php:1981
 msgid "This Month"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1980
+#: src/classes/class-wpzoom-manage-ratings.php:1982
 msgid "This Year"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1986
+#: src/classes/class-wpzoom-manage-ratings.php:1988
 msgid "Top Rated Recipes"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:1987
+#: src/classes/class-wpzoom-manage-ratings.php:1989
 msgid "Based on user ratings"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2008
+#: src/classes/class-wpzoom-manage-ratings.php:2010
 #, php-format
 msgid "Show %d"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2016
+#: src/classes/class-wpzoom-manage-ratings.php:2018
 msgid "Highest Rated"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2032
-#: src/classes/class-wpzoom-manage-ratings.php:2066
+#: src/classes/class-wpzoom-manage-ratings.php:2034
+#: src/classes/class-wpzoom-manage-ratings.php:2068
 #: src/classes/class-wpzoom-rating-stars.php:805
 msgid "vote"
 msgid_plural "votes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2042
-#: src/classes/class-wpzoom-manage-ratings.php:2077
+#: src/classes/class-wpzoom-manage-ratings.php:2044
+#: src/classes/class-wpzoom-manage-ratings.php:2079
 msgid "No rated recipes yet."
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2044
-#: src/classes/class-wpzoom-manage-ratings.php:2079
+#: src/classes/class-wpzoom-manage-ratings.php:2046
+#: src/classes/class-wpzoom-manage-ratings.php:2081
 msgid "No ratings in this period."
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2051
+#: src/classes/class-wpzoom-manage-ratings.php:2053
 msgid "Most Votes"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2099
+#: src/classes/class-wpzoom-manage-ratings.php:2101
 msgid "All Types"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2100
+#: src/classes/class-wpzoom-manage-ratings.php:2102
 msgid "User Ratings"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2101
+#: src/classes/class-wpzoom-manage-ratings.php:2103
 #: src/classes/class-wpzoom-settings.php:2013
 msgid "Comment Ratings"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2104
+#: src/classes/class-wpzoom-manage-ratings.php:2106
 msgid "All Ratings"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2111
+#: src/classes/class-wpzoom-manage-ratings.php:2113
 msgid "Filter"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2123
+#: src/classes/class-wpzoom-manage-ratings.php:2125
 msgid "Bulk Actions"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2124
-msgid "Approve"
-msgstr ""
-
-#: src/classes/class-wpzoom-manage-ratings.php:2125
-msgid "Unapprove"
-msgstr ""
-
-#: src/classes/class-wpzoom-manage-ratings.php:2126
-msgid "Delete Permanently"
-msgstr ""
-
-#: src/classes/class-wpzoom-manage-ratings.php:2128
+#: src/classes/class-wpzoom-manage-ratings.php:2130
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/term-editor.js:138
 #: src/wpzoom-blocks/recipe-card/components/VideoUpload.js:292
 msgid "Apply"
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2154
+#: src/classes/class-wpzoom-manage-ratings.php:2144
+msgid "You need a higher level of permission."
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:2145
+msgid "Sorry, you are not allowed to manage ratings."
+msgstr ""
+
+#: src/classes/class-wpzoom-manage-ratings.php:2156
 msgid "User ratings and comment ratings are currently disabled. Please enable them in the Ratings settings to manage ratings."
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2187
+#: src/classes/class-wpzoom-manage-ratings.php:2189
 msgid "No ratings found."
 msgstr ""
 
-#: src/classes/class-wpzoom-manage-ratings.php:2194
-#: src/classes/class-wpzoom-manage-ratings.php:2290
-msgid "Select All"
-msgstr ""
-
-#: src/classes/class-wpzoom-manage-ratings.php:2243
+#: src/classes/class-wpzoom-manage-ratings.php:2245
 msgid "Select rating"
 msgstr ""
 
@@ -1964,10 +2240,6 @@ msgstr ""
 #: src/classes/class-wpzoom-privacy-policy.php:70
 #: src/classes/class-wpzoom-privacy-policy.php:86
 msgid "Recipe Card Blocks Ratings"
-msgstr ""
-
-#: src/classes/class-wpzoom-privacy-policy.php:142
-msgid "Recipe"
 msgstr ""
 
 #: src/classes/class-wpzoom-privacy-policy.php:150
@@ -2075,12 +2347,19 @@ msgstr ""
 msgid "Recipe Card Step Image"
 msgstr ""
 
-#: src/classes/class-wpzoom-recipe-post-saver.php:432
-#: src/classes/class-wpzoom-recipe-scanner.php:152
+#: src/classes/class-wpzoom-recipe-post-saver.php:570
+#: src/classes/class-wpzoom-recipe-scanner.php:177
 msgid "Unknown"
 msgstr ""
 
-#: src/classes/class-wpzoom-recipe-scanner.php:181
+#: src/classes/class-wpzoom-recipe-scanner.php:106
+#: src/classes/class-wpzoom-recipe-scanner.php:138
+#: src/classes/import/class-wpzoom-import-wprm.php:150
+#: src/classes/import/class-wpzoom-import-wprm.php:224
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: src/classes/class-wpzoom-recipe-scanner.php:206
 msgid "Done!"
 msgstr ""
 
@@ -2245,10 +2524,6 @@ msgstr ""
 msgid "Installing and activating…"
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:650
-msgid "Activating…"
-msgstr ""
-
 #: src/classes/class-wpzoom-settings.php:658
 msgid "Something went wrong."
 msgstr ""
@@ -2257,16 +2532,8 @@ msgstr ""
 msgid "Done. Reloading…"
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:689
-msgid "You are not allowed to install plugins on this site."
-msgstr ""
-
 #: src/classes/class-wpzoom-settings.php:714
 msgid "WordPress could not write to the plugins folder. Install Yamidoo from Plugins → Add New instead."
-msgstr ""
-
-#: src/classes/class-wpzoom-settings.php:720
-msgid "You are not allowed to activate plugins on this site."
 msgstr ""
 
 #: src/classes/class-wpzoom-settings.php:752
@@ -2352,7 +2619,7 @@ msgid "Setup guide"
 msgstr ""
 
 #: src/classes/class-wpzoom-settings.php:869
-#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2704
+#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2709
 msgid "Ask about this recipe"
 msgstr ""
 
@@ -3453,67 +3720,71 @@ msgstr ""
 msgid "https://recipecard.io/features/?utm_source=wpadmin&utm_medium=rcb-settings&utm_campaign=features"
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:2825
+#: src/classes/class-wpzoom-settings.php:2812
 msgid "Follow us!"
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:2998
+#: src/classes/class-wpzoom-settings.php:2985
 msgid "No settings found"
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3050
+#: src/classes/class-wpzoom-settings.php:3007
+msgid "You are not allowed to reset the settings."
+msgstr ""
+
+#: src/classes/class-wpzoom-settings.php:3048
 msgid "You are not allowed to reset ratings."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3059
+#: src/classes/class-wpzoom-settings.php:3057
 msgid "Ratings are not available."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3074
+#: src/classes/class-wpzoom-settings.php:3072
 msgid "All ratings have been reset."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3110
+#: src/classes/class-wpzoom-settings.php:3108
 msgid "Default configurations for new recipes."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3116
+#: src/classes/class-wpzoom-settings.php:3114
 msgid "Recipe rating stars shown before or after post content."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3126
+#: src/classes/class-wpzoom-settings.php:3124
 msgid "Customize the rating modal that appears when visitors click on the stars to rate a recipe."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3130
+#: src/classes/class-wpzoom-settings.php:3128
 msgid "Spam safety note: when Name or Email fields are hidden, anonymous modal submissions are more likely to be spam. To protect your site, public review comments are disabled when both Name and Email are hidden."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3139
+#: src/classes/class-wpzoom-settings.php:3137
 msgid "Recipe Rating shown in the Recipe Card and Recipe Metadata."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3145
+#: src/classes/class-wpzoom-settings.php:3143
 msgid "With Lightbox, when a user clicks on the recipe and/or directions images, the image opens in a lightbox popup."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3151
+#: src/classes/class-wpzoom-settings.php:3149
 msgid "Display a list of utensils needed to cook a specific recipe."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3157
+#: src/classes/class-wpzoom-settings.php:3155
 msgid "You will get access to more Recipe Templates with the Premium version."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3163
+#: src/classes/class-wpzoom-settings.php:3161
 msgid "Add Instagram and/or Pinterest and/or Facebook CTA (call to action) in Recipe Card footer."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3169
+#: src/classes/class-wpzoom-settings.php:3167
 msgid "Display Jump to Recipe and Print Recipe buttons."
 msgstr ""
 
-#: src/classes/class-wpzoom-settings.php:3175
+#: src/classes/class-wpzoom-settings.php:3173
 msgid "Prevent Sleep mode will show the toggle to enable \"Cook Mode\", preventing the screen of their device from sleeping or going dark."
 msgstr ""
 
@@ -3552,19 +3823,14 @@ msgstr ""
 msgid "Install WP Recipe Maker"
 msgstr ""
 
-#: src/classes/import/class-wpzoom-import-wprm.php:89
-#: src/classes/import/class-wpzoom-import-wprm.php:157
-msgid "You do not have permission to perform this action."
-msgstr ""
-
-#: src/classes/import/class-wpzoom-import-wprm.php:431
+#: src/classes/import/class-wpzoom-import-wprm.php:540
 #: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:1873
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/DetailItem.js:152
 msgid "Total time"
 msgstr ""
 
-#: src/classes/import/class-wpzoom-import-wprm.php:655
+#: src/classes/import/class-wpzoom-import-wprm.php:764
 msgid "Buy Now"
 msgstr ""
 
@@ -3656,6 +3922,26 @@ msgstr ""
 
 #: src/classes/templates/wpzoom-license.php:168
 msgid "Buy AI credits"
+msgstr ""
+
+#: src/classes/templates/wpzoom-license.php:183
+msgid "Write recipes with Claude or ChatGPT"
+msgstr ""
+
+#: src/classes/templates/wpzoom-license.php:184
+msgid "Connect Claude or ChatGPT to this site with the free WPZOOM AI Connect plugin and ask in plain words. It writes and edits your recipe cards with your own AI account, and asks before it changes anything."
+msgstr ""
+
+#: src/classes/templates/wpzoom-license.php:186
+msgid "Create a recipe post for banana bread with a recipe card."
+msgstr ""
+
+#: src/classes/templates/wpzoom-license.php:187
+msgid "Update the cooking times in my lasagna recipe."
+msgstr ""
+
+#: src/classes/templates/wpzoom-license.php:188
+msgid "Change cups to grams in the ingredients of my pancake recipe."
 msgstr ""
 
 #: src/structured-data-blocks/class-wpzoom-details.php:175
@@ -3930,20 +4216,20 @@ msgstr ""
 msgid "Difficulty"
 msgstr ""
 
-#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2690
+#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2695
 #, php-format
 msgid "I have a question about the %s recipe."
 msgstr ""
 
-#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2691
+#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2696
 msgid "I have a question about this recipe."
 msgstr ""
 
-#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2705
+#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2710
 msgid "Substitutions, scaling, timing — answered from this recipe."
 msgstr ""
 
-#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2743
+#: src/structured-data-blocks/class-wpzoom-recipe-card-block.php:2748
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/skins/shared/pinterest-button.js:22
 msgid "Pin"
@@ -5797,11 +6083,6 @@ msgstr ""
 #: dist/blocks.build.js:1
 #: src/wpzoom-blocks/recipe-card/components/term-editor.js:95
 msgid "Add or edit values"
-msgstr ""
-
-#: dist/blocks.build.js:1
-#: src/wpzoom-blocks/recipe-card/components/term-editor.js:102
-msgid "Edit"
 msgstr ""
 
 #: dist/blocks.build.js:1
