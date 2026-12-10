@@ -172,40 +172,22 @@ if ( ! $user_data ) {
 }
 
 /*
- * WPZOOM AI Connect: lets Claude or ChatGPT find, write and edit recipe cards on this site. The button (the shared
- * WPZOOM_AI_Connect_Installer) installs and activates it in one click, activates it, or opens it. On WordPress older
- * than 6.9 the card only says what is needed.
+ * WPZOOM AI Connect: lets Claude or ChatGPT find, write and edit recipe cards on this site. The shared
+ * WPZOOM_AI_Connect_Installer card shows the prompts and a button that installs and activates it in one click,
+ * activates it, or opens it. On WordPress older than 6.9 it only says what is needed.
  */
-$rcb_ai_state = class_exists( 'WPZOOM_AI_Connect_Installer' ) ? WPZOOM_AI_Connect_Installer::state() : 'unsupported';
-?>
-<div class="vcard rcb-ai-connect">
-	<div class="vcard-top">
-		<img src="<?php echo esc_url( plugin_dir_url( __FILE__ ) . 'assets/img/ai-connect.svg' ); ?>" alt="">
-		<h2><?php esc_html_e( 'Write recipes with Claude or ChatGPT', 'recipe-card-blocks-by-wpzoom' ); ?></h2>
-	</div>
-	<div class="vcard-body">
-		<?php if ( 'unsupported' === $rcb_ai_state ) : ?>
-			<p><?php esc_html_e( 'AI features need WordPress 6.9 or newer.', 'recipe-card-blocks-by-wpzoom' ); ?></p>
-		<?php else : ?>
-			<p><?php esc_html_e( 'Connect Claude or ChatGPT to this site with the free WPZOOM AI Connect plugin and ask in plain words. It writes and edits your recipe cards with your own AI account, and asks before it changes anything.', 'recipe-card-blocks-by-wpzoom' ); ?></p>
-			<p class="rcb-ai-prompts-title"><?php esc_html_e( 'Try asking:', 'recipe-card-blocks-by-wpzoom' ); ?></p>
-			<ul class="rcb-ai-prompts">
-				<li><?php esc_html_e( 'Create a recipe post for banana bread with a recipe card.', 'recipe-card-blocks-by-wpzoom' ); ?></li>
-				<li><?php esc_html_e( 'Update the cooking times in my lasagna recipe.', 'recipe-card-blocks-by-wpzoom' ); ?></li>
-				<li><?php esc_html_e( 'Change cups to grams in the ingredients of my pancake recipe.', 'recipe-card-blocks-by-wpzoom' ); ?></li>
-			</ul>
-			<?php
-			WPZOOM_AI_Connect_Installer::button(
-				array(
-					'source' => 'recipe-card-blocks',
-					'class'  => 'rcb-btn',
-					'labels' => WPZoom_Admin_License::ai_connect_labels(),
-				)
-			);
-			?>
-		<?php endif; ?>
-		<p class="rcb-ai-learn-more">
-			<a href="https://www.wpzoom.com/plugins/ai-connect/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Learn more', 'recipe-card-blocks-by-wpzoom' ); ?></a>
-		</p>
-	</div>
-</div>
+if ( class_exists( 'WPZOOM_AI_Connect_Installer' ) ) {
+	WPZOOM_AI_Connect_Installer::card(
+		array(
+			'source'  => 'recipe-card-blocks',
+			'title'   => __( 'Write recipes with Claude or ChatGPT', 'recipe-card-blocks-by-wpzoom' ),
+			'text'    => __( 'Connect Claude or ChatGPT to this site with the free WPZOOM AI Connect plugin and ask in plain words. It writes and edits your recipe cards with your own AI account, and asks before it changes anything.', 'recipe-card-blocks-by-wpzoom' ),
+			'prompts' => array(
+				__( 'Create a recipe post for banana bread with a recipe card.', 'recipe-card-blocks-by-wpzoom' ),
+				__( 'Update the cooking times in my lasagna recipe.', 'recipe-card-blocks-by-wpzoom' ),
+				__( 'Change cups to grams in the ingredients of my pancake recipe.', 'recipe-card-blocks-by-wpzoom' ),
+			),
+			'labels'  => WPZoom_Admin_License::ai_connect_labels(),
+		)
+	);
+}

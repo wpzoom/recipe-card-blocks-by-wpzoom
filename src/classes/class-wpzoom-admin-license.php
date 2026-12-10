@@ -89,6 +89,9 @@ if ( ! class_exists( 'WPZoom_Admin_License' ) ) {
 				'error_install'     => __( 'You are not allowed to install plugins on this site.', 'recipe-card-blocks-by-wpzoom' ),
 				'error_activate'    => __( 'You are not allowed to activate plugins on this site.', 'recipe-card-blocks-by-wpzoom' ),
 				'error_files'       => __( 'WordPress could not write the plugin files here.', 'recipe-card-blocks-by-wpzoom' ),
+				'works_with'        => __( 'Works with', 'recipe-card-blocks-by-wpzoom' ),
+				'learn_more'        => __( 'Learn more about AI Connect', 'recipe-card-blocks-by-wpzoom' ),
+				'unsupported'       => __( 'AI features need WordPress 6.9 or newer.', 'recipe-card-blocks-by-wpzoom' ),
 			);
 		}
 
