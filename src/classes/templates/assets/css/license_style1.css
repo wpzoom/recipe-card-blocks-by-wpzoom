@@ -524,3 +524,8 @@ font-size:14px;
     }
 }
 
+/* WPZOOM AI Connect: the shared card, as wide as the .vcard boxes around it (750px plus padding and border). */
+body .wpzoom-aic-card {
+    max-width: 792px;
+    margin: 0 0 30px;
+}

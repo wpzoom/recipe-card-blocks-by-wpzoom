@@ -65,6 +65,10 @@ Trusted by thousands of food bloggers to rank higher in Google with structured r
 * Works with any theme
 * GDPR-compliant
 
+= Works with AI =
+
+Connect Claude, ChatGPT or another AI assistant to your site with the free [WPZOOM AI Connect](https://wordpress.org/plugins/wpzoom-ai-connect/) plugin, then ask it to create a recipe post for banana bread or change cups to grams in your pancake recipe. AI Connect finds, creates and edits Recipe Card blocks directly, with valid recipe structured data, using your own AI account.
+
 
 = ⭐️ PRO FEATURES ⭐️ =
 
@@ -165,6 +169,9 @@ Each rating stores the rating value, the recipe ID, the date and the visitor's I
 
 
 == Changelog ==
+
+= Unreleased =
+* Improved: one-click setup of WPZOOM AI Connect and example prompts on the AI Credits page
 
 = 4.0.6 =
 * Security: Fixed a cross-site scripting issue in posts with a Recipe Card. Thanks to Wordfence for the report.
